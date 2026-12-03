@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101116">
+<meta name="description" content="CLIPFORGE — бесплатные инструменты для идей, сценариев, контент-планов и структуры коротких видео.">
+<meta name="robots" content="index,follow">
+<title>CLIPFORGE — генератор идей и сценариев для Shorts</title>
+<style>
+:root{color-scheme:dark;--bg:#0e0f14;--panel:#171922;--panel2:#1d202b;--line:#2b2f3d;--text:#f4f5f8;--muted:#9ba1b2;--accent:#a78bfa;--accent2:#7c5ce7;--green:#80d9b0;--yellow:#f4cc7a;--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% -10%,#282044 0,transparent 35%),var(--bg);color:var(--text);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+button,input,select,textarea{font:inherit}button{cursor:pointer}.shell{max-width:1180px;margin:auto;padding:24px}.top{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:48px}.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:.08em}.logo{width:37px;height:37px;border-radius:12px;background:linear-gradient(135deg,#c4b5fd,#7c5ce7);display:grid;place-items:center;color:#15121f;font-weight:1000;font-size:20px}.topnote{color:var(--muted);font-size:13px}.hero{max-width:760px;margin-bottom:30px}.eyebrow{color:#c4b5fd;text-transform:uppercase;letter-spacing:.16em;font-size:11px;font-weight:800}.hero h1{font-size:clamp(38px,7vw,68px);line-height:1.02;letter-spacing:-.055em;margin:13px 0 16px}.grad{background:linear-gradient(90deg,#d9ccff,#9d83f5 60%,#80d9b0);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:var(--muted);font-size:17px;max-width:650px;margin:0}.layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:22px;align-items:start}.nav{position:sticky;top:20px;background:#14161e;border:1px solid var(--line);border-radius:var(--radius);padding:10px}.nav button{width:100%;text-align:left;background:transparent;color:var(--muted);border:0;border-radius:12px;padding:12px 13px;margin:2px 0}.nav button.active,.nav button:hover{background:#28243b;color:white}.nav small{display:block;color:#777e90;padding:16px 12px 5px;font-size:10px;letter-spacing:.13em;text-transform:uppercase}.main{min-width:0}.panel{background:linear-gradient(145deg,rgba(28,30,41,.98),rgba(20,22,30,.98));border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:0 16px 45px #0002}.tab{display:none}.tab.active{display:block}.sectionhead{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:22px}.sectionhead h2{margin:0 0 5px;font-size:24px;letter-spacing:-.03em}.muted{color:var(--muted)}.small{font-size:12px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}.field label{font-size:12px;color:#c3c7d2;font-weight:700}.control{width:100%;background:#10121a;border:1px solid #343849;border-radius:11px;color:var(--text);padding:12px 13px;outline:none}.control:focus{border-color:var(--accent);box-shadow:0 0 0 3px #a78bfa20}textarea.control{min-height:90px;resize:vertical}.btn{border:0;border-radius:12px;padding:12px 16px;font-weight:750;color:#171321;background:linear-gradient(135deg,#c4b5fd,#9b83f3);transition:.15s}.btn:hover{filter:brightness(1.08);transform:translateY(-1px)}.btn.secondary{background:#292d3a;color:#e7e8ef;border:1px solid #3b4051}.btn.ghost{background:transparent;color:#d9d4f4;border:1px solid #49405f}.btn.smallbtn{padding:8px 11px;font-size:12px}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.result{margin-top:22px;border:1px solid #514477;background:linear-gradient(145deg,#211d32,#171923);border-radius:15px;padding:20px;display:none}.result.show{display:block}.resulttop{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:12px}.tag{display:inline-flex;align-items:center;border:1px solid #514477;color:#d6c9ff;background:#302747;border-radius:999px;padding:5px 9px;font-size:11px;font-weight:750}.result h3{margin:10px 0 8px;font-size:21px}.result p{margin:7px 0;color:#d7d9e2}.scriptpart{border-top:1px solid #ffffff16;padding-top:12px;margin-top:13px}.scriptpart b{display:block;font-size:11px;color:#c4b5fd;text-transform:uppercase;letter-spacing:.1em;margin-bottom:5px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}.metric{padding:16px;border:1px solid var(--line);background:#151720;border-radius:14px}.metric strong{display:block;font-size:25px;letter-spacing:-.04em}.metric span{font-size:12px;color:var(--muted)}.list{display:grid;gap:10px}.item{display:flex;align-items:flex-start;justify-content:space-between;gap:15px;border:1px solid var(--line);background:#151720;border-radius:13px;padding:14px}.item h3{font-size:15px;margin:0 0 5px}.item p{font-size:12px;color:var(--muted);margin:0}.itemactions{display:flex;gap:6px;flex-shrink:0}.iconbtn{background:#252938;border:1px solid #3a4052;color:#d9dbea;border-radius:9px;padding:7px 9px}.empty{padding:28px;text-align:center;border:1px dashed #3b4050;border-radius:14px;color:var(--muted)}.plannerrow{display:grid;grid-template-columns:130px 1fr auto;gap:10px;align-items:center;padding:11px 0;border-bottom:1px solid #ffffff12}.plannerrow:last-child{border:0}.plannerrow input{min-width:0}.pill{font-size:11px;color:var(--green);background:#193329;padding:4px 8px;border-radius:99px}.footer{margin:34px 0 12px;text-align:center;color:#707789;font-size:11px}.notice{border:1px solid #5b4b2d;background:#292316;color:#e8d6aa;padding:12px 14px;border-radius:12px;font-size:12px;margin-top:18px}.hidden{display:none!important}
+@media(max-width:760px){.shell{padding:17px}.top{margin-bottom:35px}.topnote{display:none}.layout{grid-template-columns:1fr}.nav{position:static;display:flex;overflow:auto;gap:4px;padding:6px}.nav button{white-space:nowrap;width:auto;margin:0;font-size:12px;padding:10px}.nav small{display:none}.panel{padding:18px}.cards{grid-template-columns:1fr 1fr}.sectionhead{display:block}.sectionhead .btn{margin-top:12px}.plannerrow{grid-template-columns:1fr auto}.plannerrow .day{grid-column:1/-1}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}}
+@media(max-width:420px){.cards{grid-template-columns:1fr}.item{display:block}.itemactions{margin-top:10px}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header class="top">
+  <div class="brand"><div class="logo">C</div><span>CLIPFORGE</span></div>
+  <div class="topnote">Бесплатная студия короткого контента</div>
+</header>
+<section class="hero">
+  <div class="eyebrow">Creator toolkit · beta</div>
+  <h1>Создавай контент.<br><span class="grad">Не начинай с пустого листа.</span></h1>
+  <p>Идеи, сценарии и план публикаций для TikTok и YouTube Shorts — в одном простом рабочем пространстве.</p>
+</section>
+<div class="layout">
+  <nav class="nav" aria-label="Основная навигация">
+    <small>Рабочее пространство</small>
+    <button class="active" data-tab="generator">✦ Генератор</button>
+    <button data-tab="saved">♡ Сохранённое <span id="savedCount"></span></button>
+    <button data-tab="planner">▦ Планировщик</button>
+    <button data-tab="library">▤ Библиотека</button>
+    <button data-tab="about">ⓘ О проекте</button>
+  </nav>
+  <main class="main">
+    <section class="panel tab active" id="generator">
+      <div class="sectionhead"><div><h2>Генератор контента</h2><div class="muted small">Заполни пару полей — получи основу для ролика.</div></div><span class="tag">FREE</span></div>
+      <div class="formgrid">
+        <div class="field"><label for="topic">Тематика канала</label><select class="control" id="topic"><option>Развлечения</option><option>Образование</option><option>Технологии</option><option>Игры</option><option>Истории</option><option>Наука</option><option>Спорт</option><option>Еда</option><option>Путешествия</option><option>Красота и стиль</option><option>Бизнес</option><option>Другое</option></select></div>
+        <div class="field"><label for="platform">Платформа</label><select class="control" id="platform"><option>TikTok + YouTube Shorts</option><option>YouTube Shorts</option><option>TikTok</option><option>Instagram Reels</option></select></div>
+        <div class="field"><label for="goal">Цель ролика</label><select class="control" id="goal"><option>Удержать внимание</option><option>Объяснить сложное просто</option><option>Развлечь зрителя</option><option>Вызвать обсуждение</option><option>Рассказать историю</option></select></div>
+        <div class="field"><label for="tone">Подача</label><select class="control" id="tone"><option>Динамично и энергично</option><option>Спокойно и понятно</option><option>С юмором</option><option>Загадочно</option><option>Экспертно</option></select></div>
+        <div class="field full"><label for="details">Дополнительные детали (необязательно)</label><textarea class="control" id="details" placeholder="Например: канал для начинающих, ролики до 30 секунд..."></textarea></div>
+      </div>
+      <div class="actions"><button class="btn" id="generate">✦ Сгенерировать идею</button><button class="btn secondary" id="surprise">Случайная тема</button></div>
+      <div class="result" id="result" aria-live="polite">
+        <div class="resulttop"><span class="tag">ВАША ЗАГОТОВКА</span><span class="muted small" id="resultMeta"></span></div>
+        <h3 id="ideaTitle"></h3><p id="ideaDesc"></p>
+        <div class="scriptpart"><b>Зацепка · первые секунды</b><p id="hook"></p></div>
+        <div class="scriptpart"><b>Сценарный план</b><p id="structure"></p></div>
+        <div class="scriptpart"><b>Финал и вовлечение</b><p id="ending"></p></div>
+        <div class="scriptpart"><b>Вариант названия</b><p id="headline"></p></div>
+        <div class="actions"><button class="btn smallbtn" id="copyResult">Копировать всё</button><button class="btn secondary smallbtn" id="saveResult">♡ Сохранить</button><button class="btn ghost smallbtn" id="another">Другой вариант</button></div>
+      </div>
+      <div class="notice">Важно: это генератор шаблонов и творческих заготовок, а не прогноз просмотров. Проверяй факты и адаптируй сценарий под собственный стиль.</div>
+    </section>
+    <section class="panel tab" id="saved">
+      <div class="sectionhead"><div><h2>Сохранённые идеи</h2><div class="muted small">Идеи хранятся в этом браузере на твоём устройстве.</div></div><button class="btn secondary smallbtn" id="exportSaved">Экспорт .txt</button></div>
+      <div class="list" id="savedList"></div>
+    </section>
+    <section class="panel tab" id="planner">
+      <div class="sectionhead"><div><h2>Планировщик публикаций</h2><div class="muted small">Набросай простой план на неделю.</div></div><button class="btn secondary smallbtn" id="clearPlanner">Очистить</button></div>
+      <div class="muted small" style="margin-bottom:14px">Заполняй темы и отмечай публикации по мере выполнения.</div>
+      <div id="plannerRows"></div>
+      <div class="actions"><button class="btn" id="savePlanner">Сохранить план</button></div>
+      <div class="muted small" id="plannerStatus" style="margin-top:10px"></div>
+    </section>
+
+    <section class="panel tab" id="library">
+      <div class="sectionhead"><div><h2>Библиотека форматов</h2><div class="muted small">Проверенные структуры, которые можно адаптировать под свою тему.</div></div><span class="tag">STARTER PACK</span></div>
+      <div class="field" style="max-width:320px;margin-bottom:16px"><label for="libraryFilter">Фильтр по формату</label><select class="control" id="libraryFilter"><option value="all">Все форматы</option><option value="story">История</option><option value="explain">Объяснение</option><option value="compare">Сравнение</option><option value="list">Подборка</option></select></div>
+      <div class="list" id="libraryList"></div>
+      <div class="notice">Библиотека содержит редакционные шаблоны, а не реальные данные о популярности. Перед публикацией проверяй факты, права на материалы и правила платформ.</div>
+    </section>
+
+    <section class="panel tab" id="about">
+      <div class="sectionhead"><div><h2>Что такое CLIPFORGE?</h2><div class="muted small">Первая версия продукта · MVP</div></div></div>
+      <p>CLIPFORGE — рабочее пространство, которое помогает авторам быстрее переходить от идеи к структуре короткого видео.</p>
+      <div class="cards">
+        <div class="metric"><strong>01</strong><span>Идея и концепция ролика</span></div>
+        <div class="metric"><strong>02</strong><span>Зацепка и сценарный план</span></div>
+        <div class="metric"><strong>03</strong><span>Сохранение и планирование</span></div>
+      </div>
+      <h3 style="margin-top:26px">Что уже работает</h3>
+      <ul class="muted"><li>Генерация заготовок по тематикам и целям.</li><li>Копирование и сохранение идей.</li><li>Локальный планировщик публикаций.</li><li>Экспорт сохранённых идей в текстовый файл.</li><li>Адаптация под мобильные экраны.</li></ul>
+      <h3>Что нужно для следующего этапа</h3>
+      <ul class="muted"><li>Серверная часть и настоящая ИИ-генерация.</li><li>Аккаунты и синхронизация между устройствами.</li><li>Проверенные данные о трендах и аналитика.</li><li>Политика конфиденциальности и условия использования.</li><li>Подключение рекламной системы после появления аудитории.</li></ul>
+      <div class="notice">Сейчас это автономный прототип: он не отправляет введённые данные на сервер и не использует платные API. Сохранения доступны только в текущем браузере.</div>
+    </section>
+  </main>
+</div>
+<div class="footer">CLIPFORGE · Независимый демонстрационный проект · Версия 1.0 · локальный MVP</div>
+</div>
+<script>
+const $=s=>document.querySelector(s);
+const db={
+"Развлечения":[["Неожиданный поворот","Возьми привычную ситуацию и покажи её с неожиданной стороны. Сначала зритель узнаёт себя, затем получает поворот, который меняет смысл истории."],["Выбор без очевидного ответа","Предложи два варианта решения знакомой ситуации. Коротко покажи плюсы и минусы каждого и оставь зрителю право выбрать."]],
+"Образование":[["Объясни за полминуты","Выбери одно понятие, которое часто объясняют сложно. Разбей его на три простых шага и приведи пример из повседневной жизни."],["Миф или факт?","Назови распространённое утверждение по теме канала. Разбери, что в нём правда, что нет, и на чём основан корректный ответ."]],
+"Технологии":[["Функция, которую легко пропустить","Покажи одну полезную функцию устройства или приложения. Продемонстрируй задачу до и после её использования."],["Технология без сложных слов","Объясни одну технологию через бытовую аналогию. В конце обозначь, где аналогия перестаёт работать, чтобы не вводить зрителя в заблуждение."]],
+"Игры":[["Механика, которую не замечают","Разбери одну игровую механику: что она меняет, когда полезна и какую ошибку часто допускают новички."],["Два стиля прохождения","Сравни две стратегии на одном примере. Покажи, кому подходит каждая, не объявляя один вариант универсально лучшим."]],
+"Истории":[["История с загадкой","Начни с необычного, но проверяемого факта. Дай контекст, постепенно раскрой причину и заверши коротким выводом."],["Один предмет — большая история","Выбери предмет из повседневной жизни и расскажи об одном неожиданном эпизоде его истории. Проверь даты и источники."]],
+"Наука":[["Эксперимент мысли","Задай безопасный вопрос «что будет, если…». Объясни научный принцип и отдели реальный факт от мысленного допущения."],["Научный факт и его границы","Расскажи один подтверждённый научный факт и добавь, чего он сам по себе не доказывает."]],
+"Спорт":[["Разбор одного эпизода","Разбери спортивный приём или тактическое решение на общем примере. Объясни логику, а не обещай гарантированный результат."],["Правило, которое меняет игру","Выбери одно правило и покажи, как оно влияет на ход матча."]],
+"Еда":[["Почему рецепт работает","Объясни роль одного ингредиента или этапа приготовления. Добавь простой практический совет и упомяни важные меры пищевой безопасности."],["Один продукт — три идеи","Покажи три разных способа использовать один обычный продукт и коротко сравни результат."]],
+"Путешествия":[["Маршрут на один день","Собери компактный маршрут по одному району: что посмотреть, сколько времени заложить и что проверить перед поездкой."],["Деталь, которую пропускают","Расскажи об одной малоизвестной детали места и объясни, как её заметить во время посещения."]],
+"Красота и стиль":[["Разбор образа по деталям","Покажи, как сочетаются цвет, фактура и назначение вещей. Сфокусируйся на самовыражении и удобстве, а не на оценке внешности."],["Уход: факт и заблуждение","Разбери один распространённый совет по уходу, проверь его надёжность и обозначь ограничения."]],
+"Бизнес":[["Как устроена простая бизнес-модель","На понятном примере объясни, кто клиент, какую задачу решает продукт и откуда может появляться выручка."],["Разбор продукта","Возьми знакомый сервис и разложи его ценность на три части: аудитория, проблема и решение."]],
+"Другое":[["Вопрос аудитории","Сформулируй конкретный вопрос по теме канала, предложи две-три позиции и объясни, почему ответы могут различаться."],["Мини-разбор","Выбери один объект или явление из своей темы, объясни его в трёх шагах и закончи выводом."]]
+};
+const hooks=["«Есть одна вещь, которую многие упускают…»","«Давай разберёмся в этом за 30 секунд»","«Ты, вероятно, видел это, но замечал ли почему?»","«Вот что важно понять перед тем, как…»","«Сначала это кажется очевидным. Но есть нюанс…»"];
+const endings=["«А какой вариант выбрал бы ты? Напиши почему»","«Сохрани, если пригодится, и проверь на практике»","«Какой момент разобрать подробнее в следующем видео?»","«Главный вывод: сначала проверь контекст, а потом делай вывод»"];
+let current=null, saved=JSON.parse(localStorage.getItem("cf_saved")||"[]"), planner=JSON.parse(localStorage.getItem("cf_plan")||"{}");
+function pick(a){return a[Math.floor(Math.random()*a.length)]}
+function make(){
+ const topic=$("#topic").value, platform=$("#platform").value, goal=$("#goal").value, tone=$("#tone").value, details=$("#details").value.trim();
+ const pair=pick(db[topic]||db["Другое"]);
+ const hook=pick(hooks), ending=pick(endings);
+ let structure=goal==="Объяснить сложное просто"?"1. Назови вопрос или проблему.\n2. Объясни ключевую мысль простыми словами.\n3. Покажи короткий пример.\n4. Подведи итог одной фразой.":goal==="Рассказать историю"?"1. Начни с интригующей детали.\n2. Дай необходимый контекст.\n3. Раскрой развитие событий.\n4. Заверши выводом.":goal==="Вызвать обсуждение"?"1. Сформулируй спорный, но корректный вопрос.\n2. Покажи две обоснованные позиции.\n3. Обозначь важный нюанс.\n4. Пригласи зрителя аргументировать ответ.":"1. Зацепи конкретным вопросом или наблюдением.\n2. Дай зрителю контекст.\n3. Раскрой основную мысль через пример.\n4. Заверши ясным выводом.";
+ current={title:pair[0],desc:pair[1],hook,structure,ending,headline:pair[0]+" — короткий разбор",topic,platform,goal,tone,details,date:new Date().toLocaleDateString("ru-RU")};
+ $("#ideaTitle").textContent=pair[0];$("#ideaDesc").textContent=pair[1]+(details?" Дополнительный контекст: "+details:"");
+ $("#hook").textContent=hook;$("#structure").textContent=structure;$("#ending").textContent=ending;$("#headline").textContent=current.headline;$("#resultMeta").textContent=platform+" · "+tone;$("#result").classList.add("show");
+}
+$("#generate").onclick=make;$("#another").onclick=make;$("#surprise").onclick=()=>{$("#topic").selectedIndex=Math.floor(Math.random()*$("#topic").options.length);make()};
+function fullText(x){return `CLIPFORGE — заготовка для видео\nТема: ${x.topic}\nПлатформа: ${x.platform}\nЦель: ${x.goal}\nПодача: ${x.tone}\n\nИдея: ${x.title}\n${x.desc}\n\nЗацепка: ${x.hook}\n\nПлан:\n${x.structure}\n\nФинал: ${x.ending}\nНазвание: ${x.headline}\n${x.details?"Дополнительно: "+x.details:""}`}
+$("#copyResult").onclick=async()=>{if(!current)return;try{await navigator.clipboard.writeText(fullText(current));$("#copyResult").textContent="Скопировано ✓"}catch(e){fallbackCopy(fullText(current));$("#copyResult").textContent="Скопировано ✓"}setTimeout(()=>$("#copyResult").textContent="Копировать всё",1500)};
+function fallbackCopy(t){const a=document.createElement("textarea");a.value=t;document.body.append(a);a.select();document.execCommand("copy");a.remove()}
+$("#saveResult").onclick=()=>{if(!current)return;if(!saved.some(x=>x.title===current.title&&x.date===current.date&&x.topic===current.topic)){saved.unshift({...current,id:Date.now()});localStorage.setItem("cf_saved",JSON.stringify(saved));renderSaved()}$("#saveResult").textContent="Сохранено ✓";setTimeout(()=>$("#saveResult").textContent="♡ Сохранить",1400)};
+function renderSaved(){$("#savedCount").textContent=saved.length?`(${saved.length})`:"";const root=$("#savedList");root.innerHTML="";if(!saved.length){root.innerHTML='<div class="empty">Пока ничего нет. Сохрани первую идею из генератора.</div>';return}saved.forEach(x=>{const el=document.createElement("div");el.className="item";const info=document.createElement("div");const h=document.createElement("h3");h.textContent=x.title;const p=document.createElement("p");p.textContent=x.topic+" · "+x.platform+" · "+x.date;info.append(h,p);const acts=document.createElement("div");acts.className="itemactions";const cp=document.createElement("button");cp.className="iconbtn";cp.textContent="Копировать";cp.onclick=()=>fallbackCopy(fullText(x));const del=document.createElement("button");del.className="iconbtn";del.textContent="Удалить";del.onclick=()=>{saved=saved.filter(z=>z.id!==x.id);localStorage.setItem("cf_saved",JSON.stringify(saved));renderSaved()};acts.append(cp,del);el.append(info,acts);root.append(el)})}
+$("#exportSaved").onclick=()=>{if(!saved.length)return alert("Список сохранённых идей пуст.");const blob=new Blob([saved.map(fullText).join("\n\n"+"—".repeat(30)+"\n\n")],{type:"text/plain;charset=utf-8"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="clipforge-ideas.txt";a.click();URL.revokeObjectURL(a.href)};
+const days=["Понедельник","Вторник","Среда","Четверг","Пятница","Суббота","Воскресенье"];
+function renderPlanner(){const root=$("#plannerRows");root.innerHTML="";days.forEach((d,i)=>{const row=document.createElement("div");row.className="plannerrow";const day=document.createElement("div");day.className="day";day.innerHTML=`<strong>${d}</strong>`;const input=document.createElement("input");input.className="control";input.placeholder="Тема публикации…";input.value=planner[i]?.text||"";input.dataset.day=i;const label=document.createElement("label");label.className="small muted";const check=document.createElement("input");check.type="checkbox";check.checked=!!planner[i]?.done;check.dataset.done=i;label.append(check,document.createTextNode(" Готово"));row.append(day,input,label);root.append(row)})}
+$("#savePlanner").onclick=()=>{const next={};$("#plannerRows").querySelectorAll("input[data-day]").forEach(inp=>{const i=inp.dataset.day;next[i]={text:inp.value,done:!!$("#plannerRows").querySelector(`input[data-done="${i}"]`)?.checked}});planner=next;localStorage.setItem("cf_plan",JSON.stringify(planner));$("#plannerStatus").textContent="План сохранён в этом браузере."};
+$("#clearPlanner").onclick=()=>{if(confirm("Очистить план публикаций?")){planner={};localStorage.removeItem("cf_plan");renderPlanner();$("#plannerStatus").textContent="План очищен."}};
+document.querySelectorAll(".nav button[data-tab]").forEach(b=>b.onclick=()=>{document.querySelectorAll(".nav button").forEach(x=>x.classList.remove("active"));document.querySelectorAll(".tab").forEach(x=>x.classList.remove("active"));b.classList.add("active");$("#"+b.dataset.tab).classList.add("active")});
+renderSaved();renderPlanner();renderLibrary();
+
+const formats=[
+ {type:"story",name:"История с поворотом",desc:"Зацепка → контекст → неожиданный поворот → вывод.",steps:"1. Начни с необычной детали.\n2. Объясни, что произошло.\n3. Раскрой поворот или важный нюанс.\n4. Заверши выводом.",example:"«Сначала это выглядело как обычная ситуация. Но одна деталь изменила всё…»"},
+ {type:"explain",name:"Объяснение за 30 секунд",desc:"Один вопрос, одна мысль, один наглядный пример.",steps:"1. Сформулируй вопрос.\n2. Дай короткий ответ.\n3. Покажи пример.\n4. Повтори главный вывод одной фразой.",example:"«Почему это работает? Объясняю на простом примере…»"},
+ {type:"compare",name:"А против Б",desc:"Сравни два подхода честно, без искусственного победителя.",steps:"1. Назови два варианта.\n2. Сравни по одинаковым критериям.\n3. Покажи, кому какой вариант подходит.\n4. Оставь зрителю вопрос.",example:"«Что лучше выбрать? Ответ зависит от одной важной вещи…»"},
+ {type:"list",name:"Три полезных пункта",desc:"Короткая подборка с конкретной пользой в каждом пункте.",steps:"1. Обозначь тему подборки.\n2. Дай три пункта с коротким объяснением.\n3. Выдели, с чего начать.\n4. Предложи сохранить список.",example:"«Три вещи по этой теме, которые стоит знать новичку…»"},
+ {type:"story",name:"Миф и реальность",desc:"Разбери популярное утверждение и обозначь границы фактов.",steps:"1. Назови распространённое утверждение.\n2. Отдели подтверждённое от неподтверждённого.\n3. Объясни нюанс.\n4. Укажи, где проверить информацию.",example:"«Это часто повторяют как факт. Но что известно на самом деле?»"},
+ {type:"explain",name:"До и после",desc:"Покажи изменение процесса, инструмента или подхода.",steps:"1. Покажи исходную проблему.\n2. Объясни изменение.\n3. Сравни результат по понятному критерию.\n4. Укажи ограничения решения.",example:"«Вот как выглядел процесс раньше — и что можно упростить сейчас…»"}
+];
+function renderLibrary(){
+ const root=$("#libraryList"); if(!root)return; root.innerHTML="";
+ const filter=$("#libraryFilter")?.value||"all";
+ formats.filter(f=>filter==="all"||f.type===filter).forEach(f=>{
+   const el=document.createElement("div");el.className="item";
+   const info=document.createElement("div");const h=document.createElement("h3");h.textContent=f.name;
+   const p=document.createElement("p");p.textContent=f.desc;
+   const ex=document.createElement("p");ex.style.marginTop="8px";ex.style.color="#c9c1e8";ex.textContent=f.example;
+   info.append(h,p,ex);
+   const actions=document.createElement("div");actions.className="itemactions";
+   const copy=document.createElement("button");copy.className="iconbtn";copy.textContent="Копировать структуру";
+   copy.onclick=()=>fallbackCopy(f.name+"\n"+f.desc+"\n\n"+f.steps+"\n\nПример начала: "+f.example);
+   actions.append(copy);el.append(info,actions);root.append(el);
+ });
+}
+$("#libraryFilter")?.addEventListener("change",renderLibrary);
+
+</script>
+</body>
+</html>
